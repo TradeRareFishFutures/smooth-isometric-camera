@@ -1,5 +1,5 @@
 -- Author: EJ Raday
--- Used AI for some math calculations (mostly for velocity smoothing)
+-- Used VSC AI for some math calculations (mostly for velocity smoothing)
 
 -- Can be enabled/disabled using IsometricCamera.Enabled(true/false)
 --		Optional param -  IsometricCamera.Enable(true/false, true/false)
