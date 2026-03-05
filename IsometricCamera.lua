@@ -1,9 +1,4 @@
--- Author: EJ Raday
--- Used VSC AI for some math calculations (mostly for velocity smoothing)
-
--- Can be enabled/disabled using IsometricCamera.Enabled(true/false)
---		Optional param -  IsometricCamera.Enable(true/false, true/false)
---		Where second param is whether it tweens camera back. Defaults to false.
+-- i would rather kill myself than figure out how i got this math to work.
 
 local module = {}
 
