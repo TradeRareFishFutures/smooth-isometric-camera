@@ -1,5 +1,3 @@
--- i would rather kill myself than figure out how i got this math to work.
-
 local module = {}
 
 local UserInputService = game:GetService("UserInputService")
